@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local database (reseeded from src/data CSVs automatically)
+var/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Destila data pack — never committed or zipped.
+# Copy the CSVs locally into src/data/tables/ and src/data/bonus/.
+src/data/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db

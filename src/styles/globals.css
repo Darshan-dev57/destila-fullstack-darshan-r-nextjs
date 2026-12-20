@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans";
+    --font-mono: "JetBrains Mono";
+    --background: 247 247 245;
+    --foreground: 26 26 26;
+    --card: 255 255 255;
+    --card-foreground: 26 26 26;
+    --popover: 255 255 255;
+    --popover-foreground: 26 26 26;
+    --primary: 196 92 38;
+    --primary-foreground: 255 255 255;
+    --secondary: 240 240 240;
+    --secondary-foreground: 26 26 26;
+    --muted: 240 240 240;
+    --muted-foreground: 107 107 107;
+    --accent: 196 92 38;
+    --accent-foreground: 255 255 255;
+    --destructive: 179 64 46;
+    --destructive-foreground: 255 255 255;
+    --border: 231 229 228;
+    --input: 231 229 228;
+    --ring: 196 92 38;
+    --radius: 0.75rem;
+    --brand-h: 168 75 31;
+    --brand-soft: 242 219 204;
+    --tan: 212 165 116;
+    --ok: 61 122 61;
+    --warn: 196 148 38;
+    --bad: 179 64 46;
+    --ink: 26 26 26;
+    --canvas: 247 247 245;
+    --s1: 255 255 255;
+    --s2: 240 240 240;
+    --s3: 231 229 228;
+    --hair: rgba(26 26 26 / 0.08);
+    --hair2: rgba(26 26 26 / 0.16);
+  }
+
+  .dark {
+    --background: 26 26 26;
+    --foreground: 247 247 245;
+    --card: 31 31 30;
+    --card-foreground: 247 247 245;
+    --popover: 31 31 30;
+    --popover-foreground: 247 247 245;
+    --primary: 196 92 38;
+    --primary-foreground: 255 255 255;
+    --secondary: 42 42 41;
+    --secondary-foreground: 247 247 245;
+    --muted: 42 42 41;
+    --muted-foreground: 154 154 154;
+    --accent: 196 92 38;
+    --accent-foreground: 255 255 255;
+    --destructive: 179 64 46;
+    --destructive-foreground: 255 255 255;
+    --border: 67 67 66;
+    --input: 67 67 66;
+    --ring: 196 92 38;
+    --brand-h: 222 165 124;
+    --brand-soft: 90 42 16;
+    --tan: 175 128 83;
+    --ok: 103 178 103;
+    --warn: 210 176 84;
+    --bad: 199 105 90;
+    --ink: 247 247 245;
+    --canvas: 26 26 26;
+    --s1: 31 31 30;
+    --s2: 42 42 41;
+    --s3: 67 67 66;
+    --hair: rgba(247 247 245 / 0.08);
+    --hair2: rgba(247 247 245 / 0.16);
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 0, "liga" 1;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 0, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgb(196 92 38 / 0.18);
+  }
+  input[type="date"] {
+    color-scheme: light;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
