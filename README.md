@@ -729,8 +729,9 @@ The submission folder contains:
 05_ai_transcripts/       detailed Kilo export + raw Kilo/OpenCode exports
 06_video.mp4             5-minute live walkthrough (zoom, voiceover, captions)
 07_screenshots/          PNG captures (desktop + mobile, all pages)
-08_code.zip              app source/configs/tests/README/start.ps1
-                         (excludes data CSVs, node_modules/.next/var, databases)
+08_code.zip              app source/configs/tests/README/start.ps1 + 4 preview images
+                         (52 files / 68 zip entries; excludes data CSVs,
+                         node_modules/.next/var, databases)
 ```
 
 The GitHub repository is the code side of the same submission. It contains the
